@@ -571,3 +571,15 @@ src/openapi-mcp-server/*.txt
 src/openapi-mcp-server/*-coverage.xml
 src/openapi-mcp-server/junit.xml
 executive-summary.md
+level.log
+serverConfig.json
+*.pyc
+*.pyo
+*.pyd
+*.tar.gz
+.parcel-cache/
+.next/
+.nuxt/
+*_request_body.json
+api_id.txt
+logo_prompt.txt
